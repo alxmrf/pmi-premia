@@ -1,0 +1,9 @@
+<button (click)="onClick.emit()" class="btn-simple">
+
+    @for(item of lista_usuario; track $index) {
+        <h1>{{item}}</h1>
+        
+    }
+    <ng-content></ng-content>
+    <ng-content select="[test]"></ng-content>
+</button>
