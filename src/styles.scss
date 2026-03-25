@@ -1,1 +1,28 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  /* Paleta de Cores Principal - PMI */
+  --pmi-primary: #4f17a8; /* Roxo principal */
+  --pmi-secondary: #ff6110; /* Laranja de destaque */
+  --pmi-secondary-dark: #da520f; /* Laranja */
+  --pmi-dark: #200f3b; /* Roxo escuro  */
+  --pmi-neutral: #212121; /* Cinza escuro */
+
+  /* Utility */
+  --pmi-white: #ffffff;
+  --pmi-background-light: #f5f5f5;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: var(--pmi-background-light);
+  color: var(--pmi-neutral);
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}

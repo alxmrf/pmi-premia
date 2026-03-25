@@ -1,1 +1,21 @@
-<p>nav-bar</p>
+<nav class="pmi-navbar" [ngClass]="{ scrolled: isScrolled }">
+  <div class="navbar-content">
+    <div class="navbar-brand" routerLink="/">
+      <img src="/img/pmi-logo.png" alt="PMI-DF Summit Logo" class="brand-logo" />
+    </div>
+
+    <ul class="navbar-links">
+      @for (item of navItems; track item.route) {
+        <li>
+          <a [routerLink]="item.route" routerLinkActive="active-link">
+            {{ item.label }}
+          </a>
+        </li>
+      }
+    </ul>
+
+    <div class="navbar-actions">
+      <button class="btn-subscribe" routerLink="/inscricao">INSCREVA-SE</button>
+    </div>
+  </div>
+</nav>
